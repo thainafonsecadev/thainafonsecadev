@@ -2,7 +2,7 @@
 
 **Software Engineer | Java | Spring Boot |  SRE | DEVOPS | AWS**
 
-Desenvolvedora backend na Trabalho com microsserviços em Java e Spring Boot, arquitetura hexagonal e AWS, além de BFFs em Node.js e TypeScript.
+Engenheira backend atuando com microsserviços em Java e Spring Boot, arquitetura hexagonal, Observabilidade, Cloud & AWS, DevOps, além de BFFs em Node.js e TypeScript.
 
 📍 São Paulo, SP
 
